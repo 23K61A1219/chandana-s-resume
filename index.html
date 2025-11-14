@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chandana Priya Addagarla - Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* Enhanced CSS for attractiveness */
+        body { 
+            font-family: 'Roboto', sans-serif; 
+            margin: 0; 
+            padding: 0; 
+            background: linear-gradient(135deg, #eae4e0 0%, #86bbde 100%); 
+            color: #333; 
+            line-height: 1.6; 
+        }
+        header { 
+            background: linear-gradient(135deg, #91baba 0%, #8ea4c0 100%); 
+            color: white; 
+            padding: 40px 20px; 
+            text-align: center; 
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2); 
+            position: relative; 
+        }
+        header img { 
+            width: 150px; 
+            height: 150px; 
+            border-radius: 50%; 
+            border: 5px solid white; 
+            margin-bottom: 20px; 
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3); 
+        }
+        nav { 
+            background: rgba(0,0,0,0.8); 
+            padding: 15px; 
+            text-align: center; 
+            position: sticky; 
+            top: 0; 
+            z-index: 100; 
+        }
+        nav a { 
+            color: white; 
+            margin: 0 20px; 
+            text-decoration: none; 
+            font-weight: 500; 
+            transition: color 0.3s; 
+        }
+        nav a:hover { color: #9f7d5b; }
+        section { 
+            padding: 30px; 
+            margin: 30px auto; 
+            max-width: 900px; 
+            background: white; 
+            border-radius: 15px; 
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1); 
+            transition: transform 0.3s; 
+        }
+        section:hover { transform: translateY(-5px); }
+        h2 { 
+            color: #667eea; 
+            border-bottom: 3px solid #00d2d3; 
+            padding-bottom: 10px; 
+            margin-bottom: 20px; 
+        }
+        ul { list-style-type: none; padding: 0; }
+        li { margin-bottom: 15px; padding-left: 20px; position: relative; }
+        li:before { content: '▶'; color: #00d2d3; position: absolute; left: 0; }
+        .cert-button { 
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); 
+            color: white; 
+            padding: 12px 20px; 
+            border: none; 
+            border-radius: 25px; 
+            cursor: pointer; 
+            margin: 10px; 
+            display: inline-block; 
+            font-size: 14px; 
+            transition: all 0.3s; 
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2); 
+        }
+        .cert-button:hover { 
+            background: linear-gradient(135deg, #764ba2 0%, #667eea 100%); 
+            transform: scale(1.05); 
+            box-shadow: 0 6px 12px rgba(0,0,0,0.3); 
+        }
+        /* Modal styles */
+        .modal { 
+            display: none; 
+            position: fixed; 
+            z-index: 1000; 
+            left: 0; 
+            top: 0; 
+            width: 100%; 
+            height: 100%; 
+            overflow: auto; 
+            background-color: rgba(0,0,0,0.7); 
+            animation: fadeIn 0.3s; 
+        }
+        .modal-content { 
+            background-color: white; 
+            margin: 10% auto; 
+            padding: 20px; 
+            border: 1px solid #888; 
+            width: 80%; 
+            max-width: 700px; 
+            text-align: center; 
+            border-radius: 15px; 
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3); 
+        }
+        .close { 
+            color: #aaa; 
+            float: right; 
+            font-size: 28px; 
+            font-weight: bold; 
+            cursor: pointer; 
+            transition: color 0.3s; 
+        }
+        .close:hover { color: #667eea; }
+        /* Contact form styles */
+        form { max-width: 500px; margin: 0 auto; }
+        input, textarea { width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #ccc; border-radius: 5px; }
+        button[type="submit"] { 
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); 
+            color: white; 
+            padding: 12px 20px; 
+            border: none; 
+            border-radius: 25px; 
+            cursor: pointer; 
+            font-size: 16px; 
+            transition: all 0.3s; 
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2); 
+        }
+        button[type="submit"]:hover { 
+            background: linear-gradient(135deg, #764ba2 0%, #667eea 100%); 
+            transform: scale(1.05); 
+        }
+        footer { 
+            text-align: center; 
+            padding: 20px; 
+            background: rgba(0,0,0,0.9); 
+            color: white; 
+            margin-top: 50px; 
+        }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="#objective"><i class="fas fa-bullseye"></i> Objective</a>
+        <a href="#education"><i class="fas fa-graduation-cap"></i> Education</a>
+        <a href="#skills"><i class="fas fa-code"></i> Skills</a>
+        <a href="#projects"><i class="fas fa-project-diagram"></i> Projects</a>
+        <a href="#internships"><i class="fas fa-briefcase"></i> Internships</a>
+        <a href="#certifications"><i class="fas fa-certificate"></i> Certifications</a>
+        <a href="#soft-skills"><i class="fas fa-users"></i> Soft Skills</a>
+        <a href="#contact"><i class="fas fa-envelope"></i> Contact</a>
+        <a href="#declaration"><i class="fas fa-file-signature"></i> Declaration</a>
+    </nav>
+    <header>
+        <img src="chandana-pic.jpg" alt="Chandana Priya Addagarla">
+        <h1>Chandana Priya Addagarla</h1>
+        <p>Mudunuru, West Godavari, Andhra Pradesh – 534196</p>
+        <p><i class="fas fa-envelope"></i> chandanapriyaaddagarla@gmail.com | <i class="fas fa-phone"></i> [+91 9849347133]</p>
+        <p><i class="fab fa-linkedin"></i> <a href="https://www.linkedin.com/in/chandanapriya-addagarla-9798a6335/" target="_blank" style="color: white;">LinkedIn Profile</a></p>
+        <p><i class="fas fa-code"></i> <a href="https://www.codechef.com/users/chandanaaddaga" target="_blank" style="color: white;">CodeChef Profile</a></p>
+        <p><i class="fab fa-github"></i> <a href="https://github.com/23K61A1203" target="_blank" style="color: white;">GitHub Profile</a></p>
+    </header>
+    
+    <section id="objective">
+        <h2><i class="fas fa-bullseye"></i> Objective</h2>
+        <p>Enthusiastic B.Tech IT student (CGPA 8.29) seeking an entry-level position to apply skills in Python, Java, web development, and basics of data structures. Passionate about building efficient software solutions, learning emerging technologies, and contributing to the success of a growth-oriented organization.</p>
+    </section>
+    
+    <section id="education">
+        <h2><i class="fas fa-graduation-cap"></i> Education</h2>
+        <ul>
+            <li><strong>B.Tech in IT</strong>: Sasi Institute of Technology & Engineering, Tadepalligudem (JNTU Kakinada) | 2023–2027 | CGPA: 8.29</li>
+            <li><strong>Intermediate (12th) – MPC</strong>: Aditya Junior College, Tadepalligudem | 2021–2023 | 92%</li>
+        </ul>
+    </section>
+    
+    <section id="skills">
+        <h2><i class="fas fa-code"></i> Technical Skills</h2>
+        <ul>
+            <li><strong>Languages</strong>: Python, Basic Java, C</li>
+            <li><strong>Database</strong>: SQL</li>
+            <li><strong>Web Technologies</strong>: HTML, CSS, JavaScript</li>
+            <li><strong>Data Structures & Algorithms (DSA)</strong>: Basics of Arrays, Strings, Stack, Queues</li>
+        </ul>
+    </section>
+    
+    <section id="projects">
+        <h2><i class="fas fa-project-diagram"></i> Projects</h2>
+        <ul>
+            <li><strong>Community Service Project – Awareness on Plastic Pollution</strong>
+                <ul>
+                    <li>Participated in a community outreach program aimed at spreading awareness about the harmful effects of plastic pollution.</li>
+                    <li>Conducted awareness sessions in local schools and neighborhoods, distributed posters, and collaborated with a team to promote eco-friendly alternatives.</li>
+                </ul>
+            </li>
+            <li><strong>Blog Management Project – MERN Stack</strong>
+                <ul>
+                    <li>Developed a full-stack Blog Management System using MongoDB, Express.js, React, and Node.js.</li>
+                    <li>Implemented features like user authentication, post creation/editing, and comment management with a responsive UI.</li>
+                </ul>
+            </li>
+        </ul>
+    </section>
+    
+    <section id="internships">
+        <h2><i class="fas fa-briefcase"></i> Internships/Training</h2>
+        <ul>
+            <li><strong>Python Programming Internship</strong>: InternPe (ACITE-approved)
+                <ul>
+                    <li>Worked on basic Python Programming concepts including loops, functions, and file handling.</li>
+                    <li>Developed mini-projects such as snake game, calculator, and quiz application to strengthen logic building.</li>
+                    <li>Certificate ID: IPI#54780</li>
+                </ul>
+            </li>
+        </ul>
+    </section>
+    
+    <section id="certifications">
+        <h2><i class="fas fa-certificate"></i> Certifications</h2>
+        <button class="cert-button" onclick="showCert('red')">Linux Fundamentals - RedHat</button>
+        <button class="cert-button" onclick="showCert('purp')">PurpleLane - MERN Stack</button>
+        <button class="cert-button" onclick="showCert('spy')">SpyPro - Generative AI and Power BI</button>
+        <button class="cert-button" onclick="showCert('py')">Python(Basic) - HackerRank</button>
+        <button class="cert-button" onclick="showCert('os')">Operating System basics - Cisco</button>
+        <button class="cert-button" onclick="showCert('500')">500 Difficulty Rating - CodeChef</button>
+    </section>
+    
+    <section id="soft-skills">
+        <h2><i class="fas fa-users"></i> Soft Skills</h2>
+        <ul>
+            <li><strong>Teamwork</strong>: Collaborates well with others in projects and internships.</li>
+            <li><strong>Problem Solving</strong>: Analyzes challenges and finds practical solutions.</li>
+            <li><strong>Adaptability</strong>: Learns new tools and technologies quickly.</li>
+            <li><strong>Time Management</strong>: Efficiently prioritizes tasks to meet project deadlines.</li>
+        </ul>
+    </section>
+    
+    <section id="contact">
+        <h2><i class="fas fa-envelope"></i> Contact Me</h2>
+        <form id="contact-form">
+            <input type="text" name="name" placeholder="Name" required>
+            <input type="email" name="email" placeholder="Email" required>
+            <textarea name="message" placeholder="Message" rows="5" required></textarea>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+    
+    <section id="declaration">
+        <h2><i class="fas fa-file-signature"></i> Declaration</h2>
+        <p>I hereby declare that the information furnished above is true and correct to the best of my knowledge and belief. I have not concealed any material fact.</p>
+    </section>
+    
+    <footer>
+        <p>&copy; 2023 Chandana Priya Addagarla. All rights reserved.</p>
+    </footer>
+    
+    <!-- Modal for certificates -->
+    <div id="certModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h3 id="certTitle"></h3>
+            <img id="certImage" src="" alt="Certificate" style="max-width: 100%; height: auto; border-radius: 10px;">
+        </div>
+    </div>
+    
+    <script>
+        // JavaScript for modal functionality
+        function showCert(cert) {
+            const modal = document.getElementById('certModal');
+            const title = document.getElementById('certTitle');
+            const image = document.getElementById('certImage');
+            
+            // Set title and image based on cert type (updated to match your files)
+            const certData = {
+                red: { title: 'Linux Fundamentals - RedHat', img: 'red.png' },
+                purp: { title: 'PurpleLane - MERN Stack', img: 'purp.png' },
+                spy: { title: 'SpyPro - Generative AI and Power BI', img: 'spy.png' },
+                py: { title: 'Python(Basic) - HackerRank', img: 'py.png' },
+                os: { title: 'Operating System basics - Cisco', img: 'os.png' },
+                '500': { title: '500 Difficulty Rating - CodeChef', img: '500.png' }
+            };
+            
+            title.textContent = certData[cert].title;
+            image.src = certData[cert].img;
+            modal.style.display = 'block';
+        }
+        
+        function closeModal() {
+            document.getElementById('certModal').style.display = 'none';
+        }
+        
+        window.onclick = function(event) {
+            const modal = document.getElementById('certModal');
+            if (event.target == modal) {
+                modal.style.display = 'none';
+            }
+        };
+        
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+        
+        // Basic form handling (no backend; just logs to console for demo)
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Message sent! (This is a demo; integrate with a backend for real functionality.)');
+        });
+    </script>
+</body>
+</html>
